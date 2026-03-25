@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rust Bucket Productions — The Creative Gazette</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet"/>
+    <style>
+      /* ── Lock page, no scrolling ── */
+      html, body {
+        height: 100%;
+        overflow: hidden;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+      }
+  
+      /* ── Main: fill remaining space ── */
+      .main-content {
+        flex: 1;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 20px;
+      }
+  
+      /* ── Card only: compact to fit viewport ── */
+      .content-card { max-width: 860px; gap: 7px; padding: 14px 36px 12px; }
+  
+      .card-top-ornament,
+      .card-bottom-ornament,
+      .inner-rule,
+      .card-text-top,
+      .card-text-body,
+      .images-row { margin: 0; }
+  
+      .creator-img-wrap .creator-img            { width: 72px; height: 72px; }
+      .creator-img-wrap.center-img .creator-img { width: 88px; height: 88px; }
+  
+      .main-heading { font-size: 1.5rem; }
+      .tagline      { font-size: 0.82rem; }
+  
+      .drop-cap-para {
+        font-size: 0.82rem;
+        line-height: 1.55;
+      }
+      .drop-cap-para::first-letter {
+        font-size: 2.4rem;
+        margin: 3px 6px 0 0;
+      }
+  
+      .learn-more-btn { padding: 7px 28px; font-size: 0.7rem; }
+    </style>
+  </head>
+  <body>
+  
+    <!-- PAPER TEXTURE OVERLAY -->
+    <div class="paper-overlay"></div>
+  
+    <!-- HEADER / MASTHEAD -->
+    <header class="site-header">
+      <div class="header-top-rule">
+        <span class="rule-line"></span>
+        <span class="rule-ornament">✦ ❧ ✦</span>
+        <span class="rule-line"></span>
+      </div>
+  
+      <div class="masthead-title-wrap">
+        <div class="logo-circle-wrap">
+          <img src="ACTIVITY1 LOGO.png" alt="Rust Bucket Productions Logo" class="logo-circle-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="logo-circle-placeholder" style="display:none;">RBP</div>
+        </div>
+        <h1 class="masthead-title">RUST BUCKET PRODUCTIONS</h1>
+      </div>
+  
+      <p class="masthead-subtitle">THE ILLUSTRATED GAZETTE OF FINE CREATIVE ARTS &amp; VISUAL ENDEAVOURS</p>
+  
+      <div class="header-bottom-rule">
+        <span class="rule-line thick"></span>
+        <span class="rule-line thin"></span>
+      </div>
+    </header>
+  
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">HOME</a></li>
+        <li class="nav-sep">✦</li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li class="nav-sep">✦</li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li class="nav-sep">✦</li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  
+    <!-- DATELINE -->
+    <div class="dateline-bar">
+      <span>...</span>
+    </div>
+  
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-card">
+  
+        <!-- Decorative top border -->
+        <div class="card-top-ornament">
+          <span class="orn-line"></span>
+          <span class="orn-text">❧ &nbsp; SPECIAL EDITION &nbsp; ❧</span>
+          <span class="orn-line"></span>
+        </div>
+  
+        <!-- MAIN HEADING — above images -->
+        <div class="card-text-top">
+          <h2 class="main-heading">EXPERIENCE THE CREATIVE</h2>
+          <p class="tagline"><em>"Where art meets intention, and imagination finds its voice."</em></p>
+        </div>
+  
+        <!-- Thin rule -->
+        <div class="inner-rule">
+          <span class="rule-line"></span>
+          <span class="rule-ornament small">◆</span>
+          <span class="rule-line"></span>
+        </div>
+  
+        <!-- Circular Images Row -->
+        <div class="images-row">
+          <figure class="creator-img-wrap">
+            <img src="IMG (3).jpeg" alt="Creator Portrait" class="creator-img"/>
+            <figcaption class="img-caption">Fig. I</figcaption>
+          </figure>
+          <figure class="creator-img-wrap center-img">
+            <img src="HTML IMG.jpg" alt="Creator Portrait" class="creator-img"/>
+            <figcaption class="img-caption">Fig. II</figcaption>
+          </figure>
+          <figure class="creator-img-wrap">
+            <img src="IMG (4).jpeg" alt="Creator Portrait" class="creator-img"/>
+            <figcaption class="img-caption">Fig. III</figcaption>
+          </figure>
+        </div>
+  
+        <!-- Inner rule -->
+        <div class="inner-rule">
+          <span class="rule-line"></span>
+          <span class="rule-ornament small">◆</span>
+          <span class="rule-line"></span>
+        </div>
+  
+        <!-- Description Text -->
+        <div class="card-text-body">
+          <p class="drop-cap-para">
+            Rust Bucket Studios is a most distinguished creative atelier, devoted to the crafting of
+            meaningful visual experiences of the highest calibre. From brand identities of considerable
+            refinement to digital artworks of great merit, every piece is executed with heart, purpose,
+            and a bold aesthetic vision befitting the age.
+          </p>
+          <a href="about.html" class="learn-more-btn">
+            &mdash; LEARN MORE &mdash;
+          </a>
+        </div>
+  
+        <!-- Decorative bottom border -->
+        <div class="card-bottom-ornament">
+          <span class="orn-line"></span>
+          <span class="orn-text">❧ &nbsp; FINIS &nbsp; ❧</span>
+          <span class="orn-line"></span>
+        </div>
+  
+      </div>
+    </main>
+  
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-rule">
+        <span class="rule-line thick"></span>
+        <span class="rule-line thin"></span>
+      </div>
+      <div class="footer-inner">
+        <span class="footer-ornament">❧</span>
+        <p class="footer-text">&copy; 2026 RUST BUCKET PRODUCTIONS</p>
+        <span class="footer-ornament">❧</span>
+      </div>
+      <p class="footer-sub">All Rights Reserved &mdash; Printed &amp; Published by Rust Bucket Studios, Est. 2016</p>
+    </footer>
+  
+  </body>
+  </html>

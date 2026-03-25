@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Creative Portfolio — Rust Bucket Productions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet"/>
+  <style>
+    /* ── No-scroll: lock to viewport ── */
+    html, body {
+      height: 100%;
+      overflow: hidden;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .main-content {
+      flex: 1;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+    }
+
+    /* ── Wider card for 4-col grid ── */
+    .content-card {
+      max-width: 860px;
+      gap: 10px;
+      padding: 22px 40px 18px;
+    }
+
+    /* ── Subheading ── */
+    .portfolio-subheading {
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: 0.88rem;
+      color: var(--ink-faded);
+      text-align: center;
+      margin-top: -4px;
+    }
+
+    /* ── 4-column image grid ── */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px 20px;
+      width: 100%;
+      justify-items: center;
+    }
+
+    .portfolio-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .portfolio-img {
+      width: 108px;
+      height: 108px;
+      border-radius: 50%;
+      border: 3px solid var(--gold);
+      outline: 1.5px solid var(--ink-mid);
+      outline-offset: 3px;
+      object-fit: cover;
+      display: block;
+      filter: sepia(40%) contrast(1.06);
+      box-shadow: 2px 3px 10px rgba(0,0,0,0.3);
+      transition: filter 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .portfolio-img:hover {
+      filter: sepia(15%) contrast(1.12);
+      transform: translateY(-4px);
+      box-shadow: 2px 6px 18px rgba(0,0,0,0.38);
+    }
+
+    .portfolio-label {
+      font-family: var(--font-sc);
+      font-size: 0.6rem;
+      letter-spacing: 0.18em;
+      color: var(--ink-mid);
+      text-align: center;
+    }
+
+    /* ── Compact heading ── */
+    .main-heading { font-size: 1.75rem; }
+    .dateline-bar { padding: 4px 20px; }
+    .site-footer  { padding: 9px 20px 7px; }
+    .footer-sub   { font-size: 0.55rem; }
+
+    .card-top-ornament,
+    .card-bottom-ornament,
+    .inner-rule { margin: 0; }
+  </style>
+</head>
+<body>
+
+  <!-- PAPER TEXTURE OVERLAY -->
+  <div class="paper-overlay"></div>
+
+  <!-- HEADER / MASTHEAD -->
+  <header class="site-header">
+    <div class="header-top-rule">
+      <span class="rule-line"></span>
+      <span class="rule-ornament">✦ ❧ ✦</span>
+      <span class="rule-line"></span>
+    </div>
+
+    <div class="masthead-title-wrap">
+        <div class="logo-circle-wrap">
+          <img src="ACTIVITY1 LOGO.png" alt="Rust Bucket Productions Logo" class="logo-circle-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="logo-circle-placeholder" style="display:none;">RBP</div>
+        </div>
+      <h1 class="masthead-title">RUST BUCKET PRODUCTIONS</h1>
+    </div>
+
+    <p class="masthead-subtitle">THE ILLUSTRATED GAZETTE OF FINE CREATIVE ARTS &amp; VISUAL ENDEAVOURS</p>
+
+    <div class="header-bottom-rule">
+      <span class="rule-line thick"></span>
+      <span class="rule-line thin"></span>
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="main-nav">
+    <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li class="nav-sep">✦</li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li class="nav-sep">✦</li>
+      <li><a href="gallery.html" class="active">GALLERY</a></li>
+      <li class="nav-sep">✦</li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- DATELINE -->
+  <div class="dateline-bar">
+    <span>...</span>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <div class="content-card">
+
+      <!-- Top ornament -->
+      <div class="card-top-ornament">
+        <span class="orn-line"></span>
+        <span class="orn-text">❧ &nbsp; AN EXHIBITION OF WORKS &nbsp; ❧</span>
+        <span class="orn-line"></span>
+      </div>
+
+      <!-- Heading -->
+      <div class="card-text-top">
+        <h2 class="main-heading">Creative Portfolio</h2>
+        <p class="portfolio-subheading">A curated look at our latest collections and artistic ventures</p>
+      </div>
+
+      <!-- Rule -->
+      <div class="inner-rule">
+        <span class="rule-line"></span>
+        <span class="rule-ornament small">◆</span>
+        <span class="rule-line"></span>
+      </div>
+
+      <!-- 4-Column Grid of 12 Images -->
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item">
+          <img src="HTML IMG.jpg" alt="Project 01" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 01</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (1).jpeg" alt="Project 02" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 02</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (2).jpeg" alt="Project 03" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 03</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (3).jpeg" alt="Project 04" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 04</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (4).jpeg" alt="Project 05" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 05</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (5).jpeg" alt="Project 06" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 06</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (6).jpeg" alt="Project 07" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 07</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (7).jpeg" alt="Project 08" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 08</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (8).jpeg" alt="Project 09" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 09</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (9).jpeg" alt="Project 10" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 10</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (10).jpeg" alt="Project 11" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 11</span>
+        </div>
+
+        <div class="portfolio-item">
+          <img src="IMG (11).jpeg" alt="Project 12" class="portfolio-img"/>
+          <span class="portfolio-label">PROJECT 12</span>
+        </div>
+
+      </div>
+
+      <!-- Bottom ornament -->
+      <div class="card-bottom-ornament">
+        <span class="orn-line"></span>
+        <span class="orn-text">❧ &nbsp; FINIS &nbsp; ❧</span>
+        <span class="orn-line"></span>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-rule">
+      <span class="rule-line thick"></span>
+      <span class="rule-line thin"></span>
+    </div>
+    <div class="footer-inner">
+      <span class="footer-ornament">❧</span>
+      <p class="footer-text">&copy; 2026 RUST BUCKET PRODUCTIONS</p>
+      <span class="footer-ornament">❧</span>
+    </div>
+    <p class="footer-sub">All Rights Reserved &mdash; Printed &amp; Published by Rust Bucket Studios, Est. 2016</p>
+  </footer>
+
+</body>
+</html>

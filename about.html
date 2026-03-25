@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About the Collection — Rust Bucket Productions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet"/>
+  <style>
+    /* ── No-scroll: lock entire page to viewport ── */
+    html, body {
+      height: 100%;
+      overflow: hidden;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .main-content {
+      flex: 1;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 20px;
+    }
+
+    /* ── Compact card to fit everything on screen ── */
+    .content-card { max-width: 860px; gap: 7px; padding: 14px 36px 12px; }
+
+    /* ── Single circular image ── */
+    .collection-img-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .collection-img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 4px solid var(--ink);
+      outline: 2px solid var(--ink-mid);
+      outline-offset: 3px;
+      object-fit: cover;
+      display: block;
+      filter: sepia(35%) contrast(1.08);
+      box-shadow: 3px 4px 14px rgba(0,0,0,0.35);
+      transition: filter 0.3s ease, transform 0.3s ease;
+    }
+
+    .collection-img:hover {
+      filter: sepia(15%) contrast(1.12);
+      transform: translateY(-3px);
+    }
+
+    .collection-img-caption {
+      font-family: var(--font-sc);
+      font-size: 0.58rem;
+      letter-spacing: 0.13em;
+      color: var(--ink-light);
+      font-style: italic;
+    }
+
+    /* ── Three paragraphs in a row ── */
+    .collection-paragraphs {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 0;
+      width: 100%;
+    }
+
+    .collection-para {
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      line-height: 1.65;
+      color: var(--ink-mid);
+      flex: 1;
+      text-align: justify;
+      hyphens: auto;
+      padding: 0 14px;
+    }
+
+    .collection-para.first::first-letter {
+      font-family: var(--font-headline);
+      font-size: 2.4rem;
+      font-weight: 900;
+      float: left;
+      line-height: 0.78;
+      margin: 4px 6px 0 0;
+      color: var(--ink);
+    }
+
+    .para-divider {
+      width: 1px;
+      align-self: stretch;
+      background: var(--rule-color);
+      opacity: 0.3;
+      flex-shrink: 0;
+    }
+
+    /* ── Tighter dateline ── */
+    .dateline-bar { padding: 4px 20px; }
+
+    /* ── Tighter heading ── */
+    .main-heading { font-size: 1.8rem; }
+
+    .tagline { font-size: 0.85rem; }
+
+    /* ── Tighter ornaments ── */
+    .card-top-ornament,
+    .card-bottom-ornament { margin: 0; }
+
+    .inner-rule { margin: 0; }
+
+    /* ── Compact footer ── */
+    .site-footer { padding: 10px 20px 8px; }
+    .footer-sub  { font-size: 0.56rem; }
+  </style>
+</head>
+<body>
+
+  <!-- PAPER TEXTURE OVERLAY -->
+  <div class="paper-overlay"></div>
+
+  <!-- HEADER / MASTHEAD -->
+  <header class="site-header">
+    <div class="header-top-rule">
+      <span class="rule-line"></span>
+      <span class="rule-ornament">✦ ❧ ✦</span>
+      <span class="rule-line"></span>
+    </div>
+
+    <div class="masthead-title-wrap">
+        <div class="logo-circle-wrap">
+          <img src="ACTIVITY1 LOGO.png" alt="Rust Bucket Productions Logo" class="logo-circle-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="logo-circle-placeholder" style="display:none;">RBP</div>
+        </div>
+      <h1 class="masthead-title">RUST BUCKET PRODUCTIONS</h1>
+    </div>
+
+    <p class="masthead-subtitle">THE ILLUSTRATED GAZETTE OF FINE CREATIVE ARTS &amp; VISUAL ENDEAVOURS</p>
+
+    <div class="header-bottom-rule">
+      <span class="rule-line thick"></span>
+      <span class="rule-line thin"></span>
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="main-nav">
+    <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li class="nav-sep">✦</li>
+      <li><a href="about.html" class="active">ABOUT</a></li>
+      <li class="nav-sep">✦</li>
+      <li><a href="gallery.html">GALLERY</a></li>
+      <li class="nav-sep">✦</li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- DATELINE -->
+  <div class="dateline-bar">
+    <span>...</span>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <div class="content-card">
+
+      <!-- Top ornament -->
+      <div class="card-top-ornament">
+        <span class="orn-line"></span>
+        <span class="orn-text">❧ &nbsp; COLLECTOR'S EDITION &nbsp; ❧</span>
+        <span class="orn-line"></span>
+      </div>
+
+      <!-- Page Heading -->
+      <div class="card-text-top">
+        <h2 class="main-heading">About the Collection</h2>
+        <p class="tagline"><em>"A testament to vision, craft, and enduring creative spirit."</em></p>
+      </div>
+
+      <!-- Rule -->
+      <div class="inner-rule">
+        <span class="rule-line"></span>
+        <span class="rule-ornament small">◆</span>
+        <span class="rule-line"></span>
+      </div>
+
+      <!-- Single Centered Circular Image -->
+      <div class="collection-img-wrap">
+        <img
+          src="IMG (4).jpeg"
+          alt="Creator Portrait"
+          class="collection-img"
+        />
+        <span class="collection-img-caption">The Creator &mdash; Rust Bucket Productions</span>
+      </div>
+
+      <!-- Rule -->
+      <div class="inner-rule">
+        <span class="rule-line"></span>
+        <span class="rule-ornament small">◆</span>
+        <span class="rule-line"></span>
+      </div>
+
+      <!-- Three Paragraphs side by side -->
+      <div class="collection-paragraphs">
+
+        <p class="collection-para first">
+          The Collection of Rust Bucket Productions represents the culmination of years devoted
+          to the rigorous study and mastery of visual craft. Each work stands as a testament
+          to the belief that art must serve a higher purpose not merely to adorn, but to
+          communicate, to provoke thought, and to kindle within the observer a renewed
+          appreciation for beauty in its most disciplined form.
+        </p>
+
+        <div class="para-divider"></div>
+
+        <p class="collection-para">
+          Innovation, as practised within these walls, is not the reckless abandonment of
+          tradition, but its most respectful evolution. The Studio draws from the storied
+          heritage of illustrative arts, weaving time-honoured principles into works that
+          speak with unmistakable relevance to the modern age immediately recognisable,
+          yet perpetually surprising in execution.
+        </p>
+
+        <div class="para-divider"></div>
+
+        <p class="collection-para">
+          To engage with the Collection is to enter into a dialogue with the values Rust
+          Bucket Productions holds most dear: integrity of craft, clarity of vision, and
+          fidelity to the stories each commission is charged to tell. Patrons are invited
+          not merely to observe, but to carry with them the conviction that purposeful
+          creative work endures long after fashions have passed.
+        </p>
+
+      </div>
+
+      <!-- Rule -->
+      <div class="inner-rule">
+        <span class="rule-line"></span>
+        <span class="rule-ornament small">◆</span>
+        <span class="rule-line"></span>
+      </div>
+
+     
+
+      <!-- Bottom ornament -->
+      <div class="card-bottom-ornament">
+        <span class="orn-line"></span>
+        <span class="orn-text">❧ &nbsp; FINIS &nbsp; ❧</span>
+        <span class="orn-line"></span>
+      </div>
+
+    </div>
+  </main>
+
+ <!-- FOOTER -->
+ <footer class="site-footer">
+  <div class="footer-rule">
+    <span class="rule-line thick"></span>
+    <span class="rule-line thin"></span>
+  </div>
+  <div class="footer-inner">
+    <span class="footer-ornament">❧</span>
+    <p class="footer-text">&copy; 2026 RUST BUCKET PRODUCTIONS</p>
+    <span class="footer-ornament">❧</span>
+  </div>
+  <p class="footer-sub">All Rights Reserved &mdash; Printed &amp; Published by Rust Bucket Studios, Est. 2016</p>
+</footer>
+
+</body>
+</html>

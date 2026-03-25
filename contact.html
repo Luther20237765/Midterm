@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contact — Rust Bucket Productions</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&display=swap" rel="stylesheet"/>
+    <style>
+      /* Contact-only layout additions not in style.css */
+      .content-card { max-width: 860px; gap: 7px; padding: 14px 36px 12px; }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1px 1.4fr;
+        gap: 0 24px;
+        align-items: start;
+        width: 100%;
+        text-align: left;
+      }
+
+      .col-divider {
+        background: var(--rule-color);
+        align-self: stretch;
+        width: 1px;
+      }
+
+      .col-heading {
+        font-family: var(--font-headline);
+        font-weight: 700;
+        font-size: 0.82rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--ink);
+        border-bottom: 1px solid var(--rule-color);
+        padding-bottom: 4px;
+        margin-bottom: 10px;
+      }
+
+      .detail-block { margin-bottom: 12px; }
+
+      .detail-label {
+        font-family: var(--font-sc);
+        font-size: 0.58rem;
+        letter-spacing: 0.18em;
+        color: var(--ink-light);
+        margin-bottom: 2px;
+      }
+
+      .detail-value {
+        font-family: var(--font-body);
+        font-size: 0.82rem;
+        color: var(--ink-mid);
+        line-height: 1.6;
+      }
+
+      .detail-value a {
+        color: var(--ink-mid);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      .form-group { margin-bottom: 8px; }
+
+      .form-label {
+        display: block;
+        font-family: var(--font-sc);
+        font-size: 0.58rem;
+        letter-spacing: 0.16em;
+        color: var(--ink-light);
+        margin-bottom: 3px;
+      }
+
+      .form-input,
+      .form-textarea {
+        width: 100%;
+        background: var(--paper-dark);
+        border: 1px solid var(--rule-color);
+        color: var(--ink);
+        font-family: var(--font-body);
+        font-size: 0.82rem;
+        padding: 5px 8px;
+        outline: none;
+        transition: border-color 0.2s, box-shadow 0.2s;
+      }
+      
+
+      .form-input:focus,
+      .form-textarea:focus {
+        border-color: var(--gold);
+        box-shadow: 0 0 0 2px rgba(139,105,20,0.15);
+      }
+
+      .form-textarea {
+        resize: none;
+        height: 40px;
+        line-height: 1.5;
+      }
+
+      .send-btn {
+        display: block;
+        width: 100%;
+        background: var(--ink);
+        color: var(--paper);
+        font-family: var(--font-sc);
+        font-size: 0.72rem;
+        letter-spacing: 0.22em;
+        border: 2px solid var(--gold);
+        padding: 9px 0;
+        cursor: pointer;
+        margin-top: 6px;
+        box-shadow: 2px 2px 0 var(--ink-mid);
+        transition: background 0.2s, color 0.2s;
+      }
+
+      .send-btn:hover {
+        background: var(--gold);
+        color: var(--ink);
+      }
+
+      .nav-links a.active {
+        color: #f5c300;
+        text-shadow: 0 0 8px rgba(245, 195, 0, 0.6);
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- PAPER TEXTURE OVERLAY -->
+    <div class="paper-overlay"></div>
+
+    <!-- HEADER / MASTHEAD -->
+    <header class="site-header">
+      <div class="header-top-rule">
+        <span class="rule-line"></span>
+        <span class="rule-ornament">✦ ❧ ✦</span>
+        <span class="rule-line"></span>
+      </div>
+
+      <div class="masthead-title-wrap">
+        <div class="logo-circle-wrap">
+          <img src="ACTIVITY1 LOGO.png" alt="Rust Bucket Productions Logo" class="logo-circle-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="logo-circle-placeholder" style="display:none;">RBP</div>
+        </div>
+        <h1 class="masthead-title">RUST BUCKET PRODUCTIONS</h1>
+      </div>
+
+      <p class="masthead-subtitle">THE ILLUSTRATED GAZETTE OF FINE CREATIVE ARTS &amp; VISUAL ENDEAVOURS</p>
+
+      <div class="header-bottom-rule">
+        <span class="rule-line thick"></span>
+        <span class="rule-line thin"></span>
+      </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li class="nav-sep">✦</li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li class="nav-sep">✦</li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li class="nav-sep">✦</li>
+        <li><a href="contact.html" class="active">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <!-- DATELINE -->
+    <div class="dateline-bar">
+      <span>✦ &nbsp; CORRESPONDENCE &amp; ENQUIRIES &nbsp; ✦</span>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="content-card">
+
+        <div class="card-top-ornament">
+          <span class="orn-line"></span>
+          <span class="orn-text">❧ &nbsp; GET IN TOUCH &nbsp; ❧</span>
+          <span class="orn-line"></span>
+        </div>
+
+        <div class="card-text-top">
+          <h2 class="main-heading">CORRESPONDENCE &amp; ENQUIRIES</h2>
+          <p class="tagline"><em>"Every great collaboration begins with a single message well sent."</em></p>
+        </div>
+
+        <div class="inner-rule">
+          <span class="rule-line"></span>
+          <span class="rule-ornament small">◆</span>
+          <span class="rule-line"></span>
+        </div>
+
+        <!-- TWO COLUMN BODY -->
+        <div class="two-col">
+
+          <!-- LEFT: CONTACT DETAILS -->
+          <div class="contact-details">
+            <h3 class="col-heading">Contact Details</h3>
+
+            <div class="detail-block">
+              <p class="detail-label">✉ &nbsp; Electronic Post</p>
+              <p class="detail-value">
+                <a href="/cdn-cgi/l/email-protection#5a3334292f362e3f282a391a3d373b333674393537"><span class="__cf_email__" data-cfemail="71181f02041d051403011231161c10181d5f121e1c">[email&#160;protected]</span></a>
+              </p>
+            </div>
+
+            <div class="detail-block">
+              <p class="detail-label">⌂ &nbsp; Studio Address</p>
+              <p class="detail-value">
+                The Forge<br/>
+                Very Happy Jolly rd.<br/>
+                Bahay, Anim-Pito st.<br/>
+                The Moon
+              </p>
+            </div>
+
+            <div class="detail-block">
+              <p class="detail-label">◷ &nbsp; Business Hours</p>
+              <p class="detail-value">
+                Monday – Friday<br/>
+                3:00 AM – 10:00 AM PHT<br/>
+                <em style="font-size:0.72rem; color:var(--ink-light);">Closed Saturdays &amp; Sundays</em>
+              </p>
+            </div>
+          </div>
+
+          <!-- VERTICAL DIVIDER -->
+          <div class="col-divider"></div>
+
+          <!-- RIGHT: MESSAGE FORM -->
+          <div class="contact-form">
+            <h3 class="col-heading">Send a Message</h3>
+
+            <div class="form-group">
+              <label class="form-label" for="full-name">✦ &nbsp; Full Name</label>
+              <input class="form-input" type="text" id="full-name" placeholder="Your full name" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">✦ &nbsp; Email Address</label>
+              <input class="form-input" type="email" id="email" placeholder="your@email.com" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">✦ &nbsp; Your Message</label>
+              <textarea class="form-textarea" id="message" placeholder="Write your enquiry here…"></textarea>
+            </div>
+
+            <button class="send-btn" type="button">&mdash; SEND MESSAGE &mdash;</button>
+          </div>
+
+        </div>
+
+        <div class="inner-rule">
+          <span class="rule-line"></span>
+          <span class="rule-ornament small">◆</span>
+          <span class="rule-line"></span>
+        </div>
+
+        <div class="card-bottom-ornament">
+          <span class="orn-line"></span>
+          <span class="orn-text">❧ &nbsp; FINIS &nbsp; ❧</span>
+          <span class="orn-line"></span>
+        </div>
+
+      </div>
+    </main>
+
+   <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-rule">
+        <span class="rule-line thick"></span>
+        <span class="rule-line thin"></span>
+      </div>
+      <div class="footer-inner">
+        <span class="footer-ornament">❧</span>
+        <p class="footer-text">&copy; 2026 RUST BUCKET PRODUCTIONS</p>
+        <span class="footer-ornament">❧</span>
+      </div>
+      <p clas
